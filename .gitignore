@@ -1,0 +1,8 @@
+﻿__pycache__/
+*.py[cod]
+.venv/
+edge_profile/
+checkpoints/*.pt
+outputs/*.jsonl
+data/*.jsonl
+!data/.gitkeep
